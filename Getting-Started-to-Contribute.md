@@ -10,11 +10,13 @@ There are a few different ways to run this application but the recommended way i
 1. Go to [Spotify Developer Dashboard](https://developer.spotify.com/dashboard/login) and login.
 2. Click 'Create an App' and fill out the information.
 3. Copy down the Client Id and Client Secret to put into the apps configuration file.
+> IMPORTANT: Your client secret is the password to your Spotify application. Do not commit it to source or share it publically. It is recommended to use a [secret manager](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-5.0&tabs=windows)
 4. Click on Edit Settings in the top right corner.
 5. Go to Redirect URIs and enter `https://localhost:44346/account/authorized`
 
 **Setting up application**
 1. Fork and clone repository locally
-2. Go to [appsettings.json](https://github.com/hibroseph/SpotSync/blob/master/SpotSync/appsettings.json) in SpotSync web application and add your client id and client secret into the configuration file.
+2. Go to [appsettings.json](https://github.com/hibroseph/SpotSync/blob/master/SpotSync/appsettings.json) in SpotSync web application and add your client id and client secret into the configuration file. 
+> IMPORTANT: Your client secret is the password to your Spotify application. Do not commit it to source or share it publically. It is recommended to use a [secret manager](https://docs.microsoft.com/en-us/aspnet/core/security/app-secrets?view=aspnetcore-5.0&tabs=windows)
 3. Go to the root level of the application and run `docker-compose up`
 4. Your application should be running at `https://localhost:44346/`
